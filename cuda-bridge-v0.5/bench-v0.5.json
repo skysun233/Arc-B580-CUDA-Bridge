@@ -1,0 +1,54 @@
+{
+  "device": "Intel(R) Arc(TM) B580 Graphics",
+  "sizes": [
+    512,
+    1024,
+    2048
+  ],
+  "arc_cublas_v5_zig_spirv": [
+    {
+      "size": 512,
+      "median_ms": 0.092,
+      "gflops": 2908.29
+    },
+    {
+      "size": 1024,
+      "median_ms": 0.375,
+      "gflops": 5725.46
+    },
+    {
+      "size": 2048,
+      "median_ms": 2.751,
+      "gflops": 6244.7
+    }
+  ],
+  "torch_xpu_onednn_fp32": [
+    {
+      "size": 512,
+      "median_ms": 0.602,
+      "gflops": 446.15
+    },
+    {
+      "size": 1024,
+      "median_ms": 0.312,
+      "gflops": 6888.02
+    },
+    {
+      "size": 2048,
+      "median_ms": 1.453,
+      "gflops": 11821.44
+    }
+  ],
+  "batched_16x256x256x256": {
+    "arc_cublas_v5_3d_single_launch": {
+      "shape": "16x256x256x256",
+      "median_ms": 0.101,
+      "gflops": 5317.77
+    },
+    "torch_xpu_bmm": {
+      "shape": "16x256x256x256",
+      "median_ms": 0.33,
+      "gflops": 1628.81
+    }
+  }
+}

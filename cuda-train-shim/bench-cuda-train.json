@@ -1,0 +1,32 @@
+{
+  "device": "Intel(R) Arc(TM) B580 Graphics",
+  "bf16_speedup_vs_fp32": 1.02,
+  "fp32": {
+    "mode": "fp32",
+    "steps": 40,
+    "total_params": 15213568,
+    "trainable_params": 6824960,
+    "loss_start": 8.5448,
+    "loss_end": 0.0002,
+    "loss_drop_pct": 100.0,
+    "steady_step_ms": 23.08,
+    "tokens_per_sec": 88728.7,
+    "peak_vram_mb": 504.3
+  },
+  "bf16_amp": {
+    "mode": "bf16",
+    "steps": 40,
+    "total_params": 15213568,
+    "trainable_params": 6824960,
+    "loss_start": 8.4963,
+    "loss_end": 0.0002,
+    "loss_drop_pct": 100.0,
+    "steady_step_ms": 22.63,
+    "tokens_per_sec": 90519.2,
+    "peak_vram_mb": 442.1
+  },
+  "fp16_grad_scaler_smoke": {
+    "fp16_grad_scaler_ok": true,
+    "loss": 0.28732
+  }
+}

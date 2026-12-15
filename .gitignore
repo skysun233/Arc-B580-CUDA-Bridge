@@ -1,0 +1,12 @@
+*.dll
+*.exe
+*.pdb
+*.lib
+*.exp
+*.spv
+*.bmgbin
+__pycache__/
+*.pyc
+.pytest_cache/
+sycl_cache/
+*.tmp
