@@ -1,0 +1,43 @@
+﻿{
+    "timestamp":  "2026-12-16T01:41:42.1806806+09:00",
+    "os":  "Microsoft Windows NT 10.0.26300.0",
+    "gpu_name":  "Intel(R) Arc(TM) B580 Graphics",
+    "gpu_driver":  "32.0.101.8974",
+    "ze_loader_path":  "C:\\WINDOWS\\system32\\ze_loader.dll",
+    "sycl_cache_dir":  "C:\\Users\\sky\\.gemini\\antigravity\\scratch\\arc-b580-lab\\comfyui-cuda-compat\\sycl_cache",
+    "sycl_cache_exists":  true,
+    "python_exe":  "F:\\MiniMax-H3-XPU\\ComfyUI\\.venv\\Scripts\\python.exe",
+    "python_report":  {
+                          "python_version":  "3.13.18",
+                          "torch_version":  "2.13.0+xpu",
+                          "xpu_available":  true,
+                          "xpu_device_name":  "Intel(R) Arc(TM) B580 Graphics",
+                          "cuda_available_via_shim":  true,
+                          "cuda_capability_via_shim":  [
+                                                           8,
+                                                           6
+                                                       ],
+                          "vram_total_gb":  11.6,
+                          "shims":  {
+                                        "flash_attn":  "2.7.4.arcb580",
+                                        "xformers":  "0.0.29.arcb580",
+                                        "pynvml":  "12.550.arcb580",
+                                        "bitsandbytes":  "0.45.5.arcb580"
+                                    },
+                          "packages":  {
+                                           "transformers":  "5.26.0",
+                                           "safetensors":  "0.8.0",
+                                           "triton":  "3.7.2",
+                                           "peft":  "missing",
+                                           "accelerate":  "missing",
+                                           "diffusers":  "missing",
+                                           "onnxruntime":  "missing"
+                                       }
+                      },
+    "presets":  {
+                    "general":  "UR_LOADER_USE_LEVEL_ZERO_V2=1 + SYCL_CACHE_PERSISTENT=1 (推理/通用脚本)",
+                    "llm-train":  "UR_LOADER_USE_LEVEL_ZERO_V2=1 + BF16 AMP + PagedAdamW8bit (LoRA/LLM 训练)",
+                    "image":  "UR_LOADER_USE_LEVEL_ZERO_V2=1 (Diffusers/ComfyUI 画图)",
+                    "video-h3":  "UR_LOADER_USE_LEVEL_ZERO_V2=0 (规避 MiniMax H3 视频 L0 V2 DEVICE_LOST)"
+                }
+}

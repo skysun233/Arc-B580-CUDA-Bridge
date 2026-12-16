@@ -1,0 +1,50 @@
+﻿{
+  "device": "Intel(R) Arc(TM) B580 Graphics",
+  "arc_cublas_v6": {
+    "fp32": [
+      {
+        "size": 512,
+        "median_ms": 2.175,
+        "gflops": 123.39
+      },
+      {
+        "size": 1024,
+        "median_ms": 0.37,
+        "gflops": 5804.32
+      },
+      {
+        "size": 2048,
+        "median_ms": 9.15,
+        "gflops": 1877.6
+      }
+    ],
+    "fp16": [
+      {
+        "size": 1024,
+        "median_ms": 6.921,
+        "gflops": 310.3
+      },
+      {
+        "size": 2048,
+        "median_ms": 28.255,
+        "gflops": 608.03
+      }
+    ],
+    "bf16": [
+      {
+        "size": 1024,
+        "median_ms": 4.657,
+        "gflops": 461.14
+      },
+      {
+        "size": 2048,
+        "median_ms": 9.875,
+        "gflops": 1739.8
+      }
+    ],
+    "batched_16x256x256x256_fp16": {
+      "median_ms": 4.696,
+      "gflops": 114.32
+    }
+  }
+}

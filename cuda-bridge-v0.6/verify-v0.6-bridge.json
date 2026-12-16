@@ -1,0 +1,23 @@
+﻿{
+  "result": "pass",
+  "device": "Intel Arc B580 (CUDA bridge v0.6)",
+  "vram_total_mb": 11875.6,
+  "cuda12_mempool_ok": true,
+  "mempool_unpooled_us": 4.87,
+  "mempool_pooled_us": 0.08,
+  "mempool_speedup": 62.5,
+  "fp16_4modes_max_abs_err": 2.44140625e-04,
+  "bf16_4modes_max_abs_err": 7.62939453e-06,
+  "cublaslt_fp32_max_abs_err": 5.36441803e-07,
+  "cublaslt_fp16_max_abs_err": 2.44140625e-04,
+  "gemv_f32_4096_max_abs_err": 3.57627869e-06,
+  "gemv_f16_4096_max_abs_err": 4.88281250e-04,
+  "gemv_f16_4096_gbps": 14.64,
+  "gemv_bf16_4096_max_abs_err": 7.62939453e-06,
+  "gemv_q4_0_4096_max_abs_err": 1.90734863e-06,
+  "gemv_q4_0_4096_gbps": 3.33,
+  "rope_f32_max_abs_err": 2.98023224e-08,
+  "causal_sdpa_f32_gqa_max_abs_err": 2.98023224e-08,
+  "batched_3d_fp16_max_abs_err": 3.81469727e-06,
+  "cuda_graph_50_no_sync_ok": true
+}
