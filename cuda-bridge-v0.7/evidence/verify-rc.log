@@ -1,0 +1,51 @@
+{"runtime": false, "n": 10003, "max_abs_error": 0.0, "guard_unchanged": true}
+{"runtime": true, "n": 10003, "max_abs_error": 0.0, "guard_unchanged": true}
+{"runtime": true, "n": 10003, "max_abs_error": 0.0, "guard_unchanged": true}
+{"mixed_layouts": 8, "max_abs_error": 0.0}
+{"events": 2304, "buffers": 768, "all_ready": true, "unsupported_graph": 801}
+{"graph_replays": 4, "values": 65536, "q81_blocks": 5, "exact": true}
+{"model": false, "batch": 0, "q": 0, "final": false, "staged": false, "max_abs": {"r": 4.76837158203125e-07, "rs": 5.960464477539063e-08, "lo": 5.960464477539062e-07, "inj": 1.519918441772461e-06, "mix": 2.384185791015625e-07}, "guards": true}
+{"model": false, "batch": 0, "q": 0, "final": true, "staged": false, "max_abs": {"r": 0, "rs": 5.960464477539063e-08, "lo": 5.066394805908203e-07, "mix": 2.384185791015625e-07}, "guards": true}
+{"model": false, "batch": 1, "q": 0, "final": false, "staged": true, "max_abs": {"r": 7.152557373046875e-07, "rs": 5.960464477539063e-08, "xn": 7.152557373046875e-07, "lo": 5.364418029785156e-07, "inj": 9.5367431640625e-07, "mix": 2.384185791015625e-07}, "guards": true}
+{"model": false, "batch": 2, "q": 0, "final": false, "staged": false, "max_abs": {"r": 4.76837158203125e-07, "rs": 1.1920928955078125e-07, "xn": 9.5367431640625e-07, "lo": 6.556510925292969e-07, "inj": 2.086162567138672e-06, "mix": 2.384185791015625e-07}, "guards": true}
+{"model": false, "batch": 0, "q": 1, "final": false, "staged": false, "max_abs": {"r": 4.76837158203125e-07, "rs": 5.960464477539063e-08, "lo": 6.556510925292969e-07, "inj": 9.5367431640625e-07, "mix": 2.384185791015625e-07}, "guards": true}
+{"model": false, "batch": 8, "q": 1, "final": false, "staged": false, "max_abs": {"r": 4.76837158203125e-07, "rs": 1.7881393432617188e-07, "xn": 9.5367431640625e-07, "lo": 8.940696716308594e-07, "inj": 2.1457672119140625e-06, "mix": 2.980232238769531e-07}, "guards": true}
+{"model": false, "batch": 1, "q": 2, "final": false, "staged": false, "max_abs": {"r": 4.76837158203125e-07, "rs": 1.1920928955078125e-07, "lo": 7.748603820800781e-07, "inj": 1.773238182067871e-06, "mix": 2.384185791015625e-07}, "guards": true}
+{"model": false, "batch": 2, "q": 2, "final": false, "staged": false, "max_abs": {"r": 4.76837158203125e-07, "rs": 5.960464477539063e-08, "lo": 5.960464477539062e-07, "inj": 1.2516975402832031e-06, "mix": 2.384185791015625e-07}, "guards": true}
+{"model": false, "batch": 8, "q": 2, "final": false, "staged": false, "max_abs": {"r": 4.76837158203125e-07, "rs": 1.1920928955078125e-07, "lo": 9.5367431640625e-07, "inj": 1.430511474609375e-06, "mix": 2.980232238769531e-07}, "guards": true}
+{"model": false, "batch": 4, "q": 2, "final": false, "staged": false, "max_abs": {"r": 4.76837158203125e-07, "rs": 1.1920928955078125e-07, "lo": 7.152557373046875e-07, "inj": 2.205371856689453e-06, "mix": 2.384185791015625e-07}, "guards": true}
+{"symbols": 48, "guards": true, "negative": 3, "max_abs": 1.4667862615169724e-05}
+{"tokens": 1, "commit": true, "pack": false, "begin": 0, "max_abs": 2.86102294921875e-06}
+{"tokens": 1, "commit": false, "pack": true, "begin": 0, "max_abs": 1.0728836059570312e-06}
+{"tokens": 4, "commit": false, "pack": false, "begin": 0, "max_abs": 1.6689300537109375e-06}
+{"tokens": 4, "commit": true, "pack": true, "begin": 1, "max_abs": 1.430511474609375e-06}
+{"tokens": 8, "commit": false, "pack": true, "begin": 0, "max_abs": 1.9073486328125e-06}
+{"tokens": 1, "model": false, "ids_exact": true, "max_abs": 1.7753189940350467e-07}
+{"tokens": 4, "model": false, "ids_exact": true, "max_abs": 2.464217967457216e-07}
+{"publish_replays": 64, "misses": 32, "hit_only": 32, "swiglu_blocks": 64, "scale_rows": 4, "delayed_replies": 16}
+{"layer": 0, "model": false, "types": [13, 13], "errors": [5.568439519265667e-06, 6.9928391894791275e-06, 0.001443059416487813, 0.0016886330722627463]}
+{"layer": 3, "model": false, "types": [23, 12], "errors": [4.818739398615435e-07, 5.810047696286347e-07, 6.280111847445369e-06, 1.9659241381475567e-06]}
+{"kv_cross_page": true, "topk": true, "attention_error": 3.5762786865234375e-07, "logits": true}
+{
+  "result": "pass",
+  "device": "Intel Arc B580 (CUDA bridge v0.7)",
+  "vram_total_mb": 11875.6,
+  "cuda12_mempool_ok": true,
+  "mempool_unpooled_us": 7.44,
+  "mempool_pooled_us": 0.07,
+  "mempool_speedup": 100.5,
+  "fp16_4modes_max_abs_err": 2.44140625e-04,
+  "bf16_4modes_max_abs_err": 7.62939453e-06,
+  "cublaslt_fp32_max_abs_err": 5.36441803e-07,
+  "cublaslt_fp16_max_abs_err": 2.44140625e-04,
+  "gemv_f32_4096_max_abs_err": 3.57627869e-06,
+  "gemv_f16_4096_max_abs_err": 4.88281250e-04,
+  "gemv_f16_4096_gbps": 42.96,
+  "gemv_bf16_4096_max_abs_err": 7.62939453e-06,
+  "gemv_q4_0_4096_max_abs_err": 1.90734863e-06,
+  "gemv_q4_0_4096_gbps": 95.93,
+  "rope_f32_max_abs_err": 2.98023224e-08,
+  "causal_sdpa_f32_gqa_max_abs_err": 2.98023224e-08,
+  "batched_3d_fp16_max_abs_err": 3.81469727e-06,
+  "cuda_graph_50_no_sync_ok": true
+}

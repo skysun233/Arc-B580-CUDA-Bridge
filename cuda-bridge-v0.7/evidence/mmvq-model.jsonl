@@ -1,0 +1,6 @@
+{"weights": ["attn_qkv"], "columns": 1, "rows": 8192, "replays": 2, "guards": true, "max_abs": 5.744910822613747e-07}
+{"weights": ["attn_qkv"], "columns": 4, "rows": 8192, "replays": 2, "guards": true, "max_abs": 8.344788966496708e-07}
+{"weights": ["ssm_alpha", "ssm_beta"], "columns": 4, "rows": 32, "replays": 2, "guards": true, "max_abs": 1.6553588011447573e-07}
+{"weights": ["ssm_out"], "columns": 8, "rows": 2048, "replays": 2, "guards": true, "max_abs": 8.847575827530818e-07}
+{"weights": ["ffn_gate_shexp", "ffn_up_shexp"], "columns": 3, "rows": 512, "replays": 2, "guards": true, "max_abs": 3.3535286547703436e-07}
+{"weights": ["ffn_down_shexp"], "columns": 1, "rows": 2048, "replays": 2, "guards": true, "max_abs": 1.723303739709081e-07}

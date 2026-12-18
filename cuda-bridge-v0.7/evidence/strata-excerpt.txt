@@ -1,0 +1,16 @@
+strata generate: GPU 0: Intel Arc B580 (CUDA bridge v0.7), compute capability 8.0
+strata generate: per-layer slots use each layer's blob: 2120 uniform slots (4.27 GiB) -> 2520 slots, 63 per layer (4.27 GiB)
+strata generate: expert cache 2520 slots, 4.27 GiB of VRAM; policy is
+strata serve: 3444 MiB of VRAM free with everything loaded
+strata verify: captured the 1-token window (upload operation not supported, sync no error) in 77.5 ms
+strata verify: captured the 2-token window (upload operation not supported, sync no error) in 76.0 ms
+strata verify: captured the 3-token window (upload operation not supported, sync no error) in 74.0 ms
+strata verify: captured the 4-token window (upload operation not supported, sync no error) in 85.0 ms
+strata verify: captured the 5-token window (upload operation not supported, sync no error) in 98.6 ms
+strata serve: window warm-up: ms per width 1:71 2:74 3:239 4:168 5:166, total 1130 ms
+strata serve: prompt 35 tokens = 0 reused + 35 read in 1297 ms (27.0 tok/s), 3 generated in 316 ms (9.5 tok/s), drafts accepted 0 of 0, 1 checkpoints
+strata serve: prompt 30 tokens = 0 reused + 30 read in 1158 ms (25.9 tok/s), 44 generated in 2510 ms (17.5 tok/s), drafts accepted 0 of 0, 1 checkpoints
+strata serve: prompt 34 tokens = 0 reused + 34 read in 1426 ms (23.8 tok/s), 2 generated in 98 ms (20.5 tok/s), drafts accepted 0 of 0, 1 checkpoints
+strata serve: prompt 45 tokens = 0 reused + 45 read in 1612 ms (27.9 tok/s), 132 generated in 8498 ms (15.5 tok/s), drafts accepted 4 of 14, 1 checkpoints
+strata serve: prompt 223 tokens = 0 reused + 223 read in 8640 ms (25.8 tok/s), 35 generated in 1773 ms (19.7 tok/s), drafts accepted 0 of 0, 1 checkpoints
+strata serve: prompt 897 tokens = 0 reused + 897 read in 39496 ms (22.7 tok/s), 5 generated in 269 ms (18.6 tok/s), drafts accepted 0 of 0, 1 checkpoints

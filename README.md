@@ -1,4 +1,10 @@
-# Arc-B580-CUDA-Bridge (`v0.6`)
+# Arc-B580-CUDA-Bridge
+
+## v0.7.0-rc.1 · Strata Q4-lite on B580
+
+[源码与复现步骤](cuda-bridge-v0.7/README.md) · [预编译包](https://github.com/skysun233/Arc-B580-CUDA-Bridge/releases/tag/v0.7.0-rc.1)
+
+原版 CUDA Strata 0.1.77 在 Arc B580 上完成 Qwen4-35B-A3B IQ4_XS 文本推理。新增 MMVQ、GR、GDN、MoE、QSA 等内核和 CPU 专家同步。当前仅验证单设备串行请求。128K 是配置上限，批量 MMQ 尚未完成。v0.6 仍为稳定版。
 
 面向 **Intel Arc B580 (Xe2 / Battlemage, 11.60 GiB VRAM, Level Zero)** 的双轨 CUDA 转译与全生态兼容项目（`v0.1 -> v0.6`）：同时覆盖 **原生 CUDA 12 / cuBLAS / cuBLASLt C/C++ 转译桥** 与 **PyTorch / HF / QLoRA / ComfyUI 零改动 Python AI 兼容层**。
 

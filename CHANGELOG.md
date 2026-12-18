@@ -1,4 +1,10 @@
-# Changelog (`v0.1 -> v0.6`)
+# Changelog
+
+## v0.7.0-rc.1 · Strata Q4-lite on B580
+
+[源码与复现步骤](cuda-bridge-v0.7/README.md) · [预编译包](https://github.com/skysun233/Arc-B580-CUDA-Bridge/releases/tag/v0.7.0-rc.1)
+
+原版 CUDA Strata 0.1.77 在 Arc B580 上完成 Qwen4-35B-A3B IQ4_XS 文本推理。新增 MMVQ、GR、GDN、MoE、QSA 等内核和 CPU 专家同步。当前仅验证单设备串行请求。128K 是配置上限，批量 MMQ 尚未完成。v0.6 仍为稳定版。
 
 ## v0.6 (2026-12-16)
 
