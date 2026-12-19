@@ -1,4 +1,10 @@
-# Changelog (`v0.1 -> v0.6`)
+# Changelog
+
+## [v0.7.0-rc.2](./cuda-bridge-v0.7.0-rc.2/README.md)
+
+- Added a standalone Windows x64 bridge for the tested CUDA Strata 0.1.77 Q4-lite binary on Intel Arc B580. This continues the [rc.1 source](https://github.com/skysun233/Arc-B580-CUDA-Bridge/tree/7b71fa573d19d4d2ecb1738dd7d9a1579e281a7c/cuda-bridge-v0.7).
+- Added batched prompt processing, vectorized Q8 MMVQ for one to four columns, sliced GDN updates and expert graph replay tests.
+- Included a text profile generator with a compatibility option, source checksums and standalone regression tests. Existing v0.6 and Python compatibility directories are unchanged.
 
 ## v0.6 (2026-12-16)
 

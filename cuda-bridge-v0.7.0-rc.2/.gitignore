@@ -1,0 +1,9 @@
+/out/
+/results/
+/.zig-global/
+/.zig-local/
+/strata/
+*.log
+*.npz
+*.gguf
+*.safetensors

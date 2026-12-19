@@ -1,4 +1,8 @@
-# Arc-B580-CUDA-Bridge (`v0.6`)
+# Arc-B580-CUDA-Bridge
+
+**[v0.7.0-rc.2 · Strata CUDA 转译层](./cuda-bridge-v0.7.0-rc.2/README.md)** 适用于 Windows x64、单张 Intel Arc B580 和 Strata CUDA Q4-lite 0.1.77。新增批量预填充、Q8 多列计算与分段 GDN。目录内提供源码、构建脚本、回归测试和独立配置生成器。实测与适用范围见[复现说明](./cuda-bridge-v0.7.0-rc.2/README.md)。
+
+下方保留 v0.6 稳定版及 Python 兼容层的原说明。
 
 面向 **Intel Arc B580 (Xe2 / Battlemage, 11.60 GiB VRAM, Level Zero)** 的双轨 CUDA 转译与全生态兼容项目（`v0.1 -> v0.6`）：同时覆盖 **原生 CUDA 12 / cuBLAS / cuBLASLt C/C++ 转译桥** 与 **PyTorch / HF / QLoRA / ComfyUI 零改动 Python AI 兼容层**。
 
